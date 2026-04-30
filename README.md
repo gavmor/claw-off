@@ -19,6 +19,7 @@ Comparative trials of **autonomous** agent harnesses — systems that take a goa
 | [helix](https://github.com/helixml/helix) | ? | ? | Private agent fleet, isolated envs per agent |
 | [localgpt](https://github.com/localgpt-app/localgpt) | Rust | 1.1K | Local AI agent, explorable world model |
 | [continuous-claude](https://github.com/AnandChowdhary/continuous-claude) | Shell | 1.3K | PR-loop: runs Claude Code continuously, merges on green |
+| [moltis](https://github.com/moltis-org/moltis) | Rust | ? | One binary, sandboxed, multi-provider LLMs, voice, memory, Telegram/WhatsApp/Discord/Teams, MCP |
 | [beehive](https://github.com/storozhenko98/beehive) | ? | ? | Agents across isolated git workspaces |
 
 ## Out of Scope — Driven Harnesses
